@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&display=swap");
+.overlay-root {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 18px;
+  background: linear-gradient(135deg, #14042b, #2c0f5f, #14042b);
+  border-radius: 22px;
+  color: white;
+  font-family: Inter, system-ui, sans-serif;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.85);
+}
+
+.team {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+}
+
+.team img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+.score .runs {
+  font-size: 38px;
+  font-weight: 900;
+  color: #ffd54a;
+}
+
+.score .overs {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.info-box {
+  padding: 6px 14px;
+  background: white;
+  color: black;
+  font-weight: 900;
+  border-radius: 10px;
+  animation: fadeSlide 0.6s ease;
+}
+
+.need-box {
+  padding: 6px 14px;
+  background: #ff5252;
+  color: white;
+  font-weight: 900;
+  border-radius: 10px;
+  animation: pulse 1.8s infinite;
+}
+
+.batsmen {
+  display: flex;
+  gap: 16px;
+}
+
+.batsman {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.batsman img {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+}
+
+.batsman.striker {
+  background: rgba(255,255,255,0.18);
+  padding: 6px 10px;
+  border-radius: 14px;
+}
+
+.bowler {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.bowler img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 rgba(255,82,82,0.6); }
+  50% { box-shadow: 0 0 14px rgba(255,82,82,0.9); }
+  100% { box-shadow: 0 0 0 rgba(255,82,82,0.6); }
+}
